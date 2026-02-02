@@ -1,0 +1,22 @@
+.toggleBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: var(--radius-full);
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.toggleBtn:hover {
+    background-color: var(--surface-hover);
+    transform: rotate(15deg);
+}
+
+.toggleBtn svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}

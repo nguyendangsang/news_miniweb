@@ -1,0 +1,47 @@
+.searchForm {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 300px;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    padding-right: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    background-color: var(--surface);
+    color: var(--text-main);
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.1);
+}
+
+.searchButton {
+    position: absolute;
+    right: 0.5rem;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.searchButton:hover {
+    color: var(--accent);
+}
+
+.searchButton svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
